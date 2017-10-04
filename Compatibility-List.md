@@ -1,0 +1,39 @@
+There is also one available [here](http://emaculation.com/doku.php/compatibility_sheet). Everyone's results may vary, of course, as may my own to that article.
+
+So anyway, let's meet the host system!  
+System76 Gazelle Professional (gazp7)  
+CPU: Intel i7-3720QM @ 2.6GHz  
+RAM: 16GB  
+GPU: Intel HD Graphics 4000  
+OS: Xubuntu 17.04  
+DE: Xfce 4.12  
+Kernel: 4.10.0-33  
+
+Guest configurations:  
+BasiliskII 2017-Oct-04 (SDL audio/video)
+Screen: Windowed 1600x900  
+Network: sheep_net  
+ROM: Quadra 950  
+RAM: 512MB  
+Model: Quadra (14)  
+CPU: 68040  
+FPU: Yes  
+JIT: Yes
+OS: Mac OS 8.1
+Ignore SIGSEGV: Yes
+Idle  wait: Yes
+
+SheepShaver 2017-Oct-04 (SDL audio/video)
+Screen: Windowed 1600x900
+Network: sheep_net
+ROM: Power Mac 7200/7500/8500/9500
+RAM: 1GB
+QuickDraw acceleration: Yes
+Ignore SIGSEGV: Yes
+Ignore illegal instructions: Yes
+JIT: Yes
+JIT 68k: No
+Idle wait: Yes
+OS: Mac OS 9.0.4
+
+But enough about those two, let's get on with the compatibility.
