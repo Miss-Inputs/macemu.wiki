@@ -38,7 +38,8 @@ OS: Mac OS 9.0.4
 QuickTime: 4.1.2
 
 But enough about those two, let's get on with the testing. I've decided to put it here:
-https://docs.google.com/spreadsheets/d/15WjU16VicMyP4kuEnGeFWoGxDtw6ud6kUqwBtjiHQsY/edit?usp=sharing
-(Red = doesn't work, yellow = works with issues, gray = not tested yet)
+https://docs.google.com/spreadsheets/d/15WjU16VicMyP4kuEnGeFWoGxDtw6ud6kUqwBtjiHQsY/edit?usp=sharing  
+(Red = doesn't work, yellow = works with issues, gray = not tested yet)  
+Columns should be self explanatory, but if they aren't, they are the name and version of the app/game being tested, which emulator they were tested on (PPC apps have a "N/A (PPC)" in the BasiliskII results column since you can't exactly run PPC code on a 68K emulator), some general notes, and then for your convenience there's what system requirements I can find so you know if your particular setup isn't going to work.
 
 Do HyperCard stacks go in the list as usual, or do I put them under the list entry for HyperCard? Hmm... I hate decision making.
