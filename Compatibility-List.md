@@ -39,5 +39,6 @@ QuickTime: 4.1.2
 
 But enough about those two, let's get on with the testing. I've decided to put it here:
 https://docs.google.com/spreadsheets/d/15WjU16VicMyP4kuEnGeFWoGxDtw6ud6kUqwBtjiHQsY/edit?usp=sharing
+(Red = doesn't work, yellow = works with issues, gray = not tested yet)
 
-Do HyperCard stacks go in the list as usual, or do I put them under the list entry for HyperCard? Hmm...
+Do HyperCard stacks go in the list as usual, or do I put them under the list entry for HyperCard? Hmm... I hate decision making.
