@@ -23,18 +23,19 @@ OS: Mac OS 8.1
 Ignore SIGSEGV: Yes
 Idle  wait: Yes
 
-SheepShaver 2017-Oct-04 (SDL audio/video)
-Screen: Windowed 1600x900
-Network: sheep_net
-ROM: Power Mac 7200/7500/8500/9500
-RAM: 1GB
-QuickDraw acceleration: Yes
-Ignore SIGSEGV: Yes
-Ignore illegal instructions: Yes
-JIT: Yes
-JIT 68k: No
-Idle wait: Yes
-OS: Mac OS 9.0.4
+SheepShaver 2017-Oct-04 (SDL audio/video)  
+Screen: Windowed 1600x900  
+Network: sheep_net  
+ROM: Power Mac 7200/7500/8500/9500  
+RAM: 1GB  
+QuickDraw acceleration: Yes  
+Ignore SIGSEGV: Yes  
+Ignore illegal instructions: Yes  
+JIT: Yes  
+JIT 68k: No  
+Idle wait: Yes  
+OS: Mac OS 9.0.4  
+QuickTime: 4.1.2
 
 But enough about those two, let's get on with the testing. I've decided to put it here:
 https://docs.google.com/spreadsheets/d/15WjU16VicMyP4kuEnGeFWoGxDtw6ud6kUqwBtjiHQsY/edit?usp=sharing
