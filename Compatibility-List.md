@@ -36,12 +36,5 @@ JIT 68k: No
 Idle wait: Yes
 OS: Mac OS 9.0.4
 
-But enough about those two, let's get on with the compatibility.
-
-|Name|Version|Basilisk II|SheepShaver|
-|----|-------|-----------|-----------|
-|Apple IR File Exchange|1.2.4| | |
-|Apple LaserWriter Software Desktop Printer Utility|1.2| |Can create a PostScript translator for LaserWriter 8 with this, which can produce a .ps file readable on the host. Neat!|
-|AppleScript Script Editor|1.41| |Works|
-|ColorSync Profile First Aid|2.6| |No problems found|
-|CPU Energy Saver|1.0.6| |"The control panel "CPU Energy Saver" can not be used on this Machine"|
+But enough about those two, let's get on with the testing. I've decided to put it here:
+https://docs.google.com/spreadsheets/d/15WjU16VicMyP4kuEnGeFWoGxDtw6ud6kUqwBtjiHQsY/edit?usp=sharing
