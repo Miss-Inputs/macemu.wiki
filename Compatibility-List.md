@@ -39,8 +39,13 @@ QuickTime: 4.1.2
 
 But enough about those two, let's get on with the testing. I've decided to put it here:
 https://docs.google.com/spreadsheets/d/15WjU16VicMyP4kuEnGeFWoGxDtw6ud6kUqwBtjiHQsY/edit?usp=sharing  
-(Red = doesn't work, yellow = works with issues, gray = not tested yet)  
-Columns should be self explanatory, but if they aren't, they are the name and version of the app/game being tested, which emulator they were tested on (PPC apps have a "N/A (PPC)" in the BasiliskII results column since you can't exactly run PPC code on a 68K emulator), some general notes, and then for your convenience there's what system requirements I can find so you know if your particular setup isn't going to work.  
+The "BasiliskII" and "SheepShaver" columns are a rating out of 5 with the meaning being such:
+1: Crashes/freezes/hangs emulator, otherwise requiring restart of whole system
+2: Doesn't run, but doesn't crash the rest of the system; or runs but does nothing
+3: Runs with severe issues (crashing, hanging, etc)
+4: Works with minor issues
+5: Works properly
+Other columns should be self explanatory, but if they aren't, they are the name and version of the app/game being tested, which emulator they were tested on (PPC apps have a "N/A (PPC)" in the BasiliskII results column since you can't exactly run PPC code on a 68K emulator), some general notes, and then for your convenience there's what system requirements I can find so you know if your particular setup isn't going to work. Also year and URL so you can try them yourself if they're a free/shareware download or I'm just a huge nerd and like cataloguing things okay?
 A lot of games refer to physical screen sizes (12 inches, 14 inches, etc) in their documentation. Presumably this is actually a screen resolution requirement.
 
 Do HyperCard stacks go in the list as usual, or do I put them under the list entry for HyperCard? Hmm... I hate decision making.
