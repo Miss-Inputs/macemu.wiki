@@ -17,15 +17,25 @@ As we may already know, SheepShaver right now emulates a PowerPC G4 @ 100MHz, wi
 - Interpreter, cached interpreter, and JIT modes
 - Emulation is actually quite far along, and it's actively developed by a lot of people, fuck I love Dolphin so much
 - Gekko is based on the same PPC 750CXE that some iBook models and the last iMac G3 used, but with 50 new instructions, a modified FPU with SIMD (I hope it's still backwards compatible with the old FPU instructions), and runs at 486MHz as opposed to the 750CXE's 100-133MHz, 256KB L2 cache, 162MHz memory bus.
-- Broadway uses the G3 microarchitecture and is actually nearly identical to a PowerPC 750CL 
+  - A number of Macs used the 750CX which the 750CXE is a minor revision of (increased speed to 700MHz and 133MHz memory bus, which Gekko increases further anyway)
+- Broadway uses the G3 microarchitecture and is actually nearly identical to a PowerPC 750CL; Power Mac G3s used the PPC 750 without the CL but still. Runs at 726MHz
+- Emulates Gamecube MMU
+
+[MAME](http://mamedev.org/): Power Mac 6100
+- GPL2, but Mac emulation is BSD licensed
+- pmac6100 driver (in mac.cpp) doesn't work, in particular sound doesn't work (MACHINE_NOT_WORKING | MACHINE_NO_SOUND)
+- welp
+- The PowerPC device is there, though, and I can't tell if it works or not
+- macpci.cpp is also a Mac-related thing for PCI Macs, but it is currently only there for the Bandai Pippin
 
 ---
-Power Architecture but not PowerPC:
+Power Architecture but not necessarily a microarchitecture that would be of any use:
 
 [Decaf](https://github.com/decaf-emu/decaf-emu): Espresso used in Nintendo Wii U
 - GPL3
 - Advertises compatibility with explicitly nothing (Github issues provide a bit more insight into how far along the emulation actually is)
 - JIT and interpreter
+- Espresso MIGHT be G3 microarchitecture actually, but who knows yet
 
 [Xenia](http://xenia.jp/): Microsoft XCPU/Xenon used in Xbox 360
 - In "early development" so it might not be all there yet
