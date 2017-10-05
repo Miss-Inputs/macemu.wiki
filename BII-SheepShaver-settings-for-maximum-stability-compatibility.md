@@ -31,5 +31,5 @@ Anyway, I'm just personally having better success with old world ROMs. I went wi
 - When MMU is implemented one day, 9.1 and above would be the best option, because it touts stability as one of its new improvements, probably using the MMU. Until then, you want at least 8.6, which is when they added a nanokernel which makes things more stable (IIRC they added protected memory). You'll need 8.6 or higher anyway for Classilla.
 - Mac OS 9 adds support for Carbon apps. I thought 8.6 could do Carbon, maybe I'm misremembering.
 ### QuickTime
-- The last version of QuickTime you can get for Mac OS 9 is 6.0.3.
+- The last version of QuickTime you can get for Mac OS 9 is 6.0.3, 5.0.5 being the lastest version if you're still on 8.5.
 - I seem to recall QuickTime 5 didn't work well for me though, so I ended up using QuickTime 4.1.2 instead. I need to go back and re-test all the versions though since there's probably a thing that requires QT5.
