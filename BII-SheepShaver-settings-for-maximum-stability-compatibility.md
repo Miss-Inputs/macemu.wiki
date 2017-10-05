@@ -34,10 +34,18 @@ As I said earlier, JIT is the default and seems to be safe. 68K JIT though... I 
 Hmm... you can either have SheepShaver crash when something goes wrong, or you can have it... not crash and just not run the offending program. 🤔🤔🤔🤔🤔🤔🤔🤔🤔🤔🤔🤔🤔🤔🤔🤔🤔🤔🤔🤔
 
 It'll probably crash anyway, though, but I feel it doesn't hurt to turn these options on. Maybe if you're developing SheepShaver or a Mac application you might turn these off, but then you probably already know what you're doing.
+### Graphics
+- I haven't even tried turning off QuickDraw acceleration. It does do something (it's referenced in video_vosf.h and gfxaccel.cpp), so I should figure out what it actually does at some point.
+- Set refresh rate to 60Hz, don't be a dork. Why is that frameskip even a thing? _Why_ the heck is 15Hz the default?
+### RAM
+You'll need at least 32MB of RAM for Mac OS 9, I would suggest at least 64MB if you really want to be stingy and use the least amount possible, because you want to actually run applications. ...You do, right? Anyway, it's really just a matter of your host system. I can give it the maximum of 1GB, so I do. The only disadvantage I can see from doing this is that TechTool Pro 2 takes longer to do RAM tests.
+
+You might be able to get away with 16MB for 7.5.5 I guess.
 ## OS installation
 ### Version
 - When MMU is implemented one day, 9.1 and above would be the best option, because it touts stability as one of its new improvements, probably using the MMU. Until then, you want at least 8.6, which is when they added a nanokernel which makes things more stable (IIRC they added protected memory). You'll need 8.6 or higher anyway for Classilla.
 - Mac OS 9 adds support for Carbon apps. I thought 8.6 could do Carbon, maybe I'm misremembering.
+- If you insist on using System 7.5.3, you might as well update to 7.5.5 which also adds more stability.
 ### QuickTime
 - The last version of QuickTime you can get for Mac OS 9 is 6.0.3, 5.0.5 being the lastest version if you're still on 8.5.
 - I seem to recall QuickTime 5 didn't work well for me though, so I ended up using QuickTime 4.1.2 instead. I need to go back and re-test all the versions though since there's probably a thing that requires QT5.
