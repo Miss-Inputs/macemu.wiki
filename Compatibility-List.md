@@ -1,4 +1,6 @@
-There is also one available [here](http://emaculation.com/doku.php/compatibility_sheet). Everyone's results may vary, of course, as may my own to that article.
+There is also one available [here](http://emaculation.com/doku.php/compatibility_sheet). Everyone's results may vary, of course, as may my own to that article. Basically because I have shitty luck with everything in life, I will always get the worst results from emulation possible. Therefore if I get anything working, it should be near-guaranteed to work for anyone else.
+
+Speaking of shitty luck, **do not trust the Basilisk II tests at the moment**. I fucked up something bigtime.
 
 So anyway, let's meet the host system!  
 System76 Gazelle Professional (gazp7)  
