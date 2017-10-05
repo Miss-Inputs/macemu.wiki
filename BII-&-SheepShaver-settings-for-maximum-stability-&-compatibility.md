@@ -26,7 +26,7 @@ At the moment these are just based off my experiences, not digging into the actu
 ### ROM
 QuickTime doesn't like New World ROMs. Or maybe I'm just unlucky. It's still an emulation bug because QuickTime can run on a G3 or whatever just fine in real life and would never break horribly for everyone, it's QuickTime after all.
 
-Anyway, I'm just personally having better success with old world ROMs. I went with Power Mac 7200/7500/8500/9500 (md5 dfebb8fdad4124e02608429d98bf349b) (SheepShaver reports the machine ID as being a Power Mac 9500, as easily seen in Apple System Profiler, so it fits), which seems to work fine, except for the parts that don't work fine no matter what ROM I choose.
+Anyway, I'm just personally having better success with old world ROMs. I find that a lot of them have issues with restarting from inside the emulated system, they'll just hang to a gray screen after the shutdown part. Power Mac G3 (Desktop) seems to work, and the Happy Mac is in colour too so that's nice. I like the Happy Mac. I wish other computers had stuff like that.
 ### Network
 If you're on 64-bit Linux there's an issue where slirp basically doesn't work. By doesn't work I mean all web browsers will crash SheepShaver if you try to go anywhere. You'll need sheep_net in that case.
 ### JIT
