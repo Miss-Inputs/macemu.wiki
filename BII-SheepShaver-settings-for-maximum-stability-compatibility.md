@@ -26,6 +26,14 @@ This page, then, is a project if you will of sorts to figure out which settings 
 QuickTime doesn't like New World ROMs. Or maybe I'm just unlucky. It's still an emulation bug because QuickTime can run on a G3 or whatever just fine in real life and would never break horribly for everyone, it's QuickTime after all.
 
 Anyway, I'm just personally having better success with old world ROMs. I went with Power Mac 7200/7500/8500/9500 (md5 dfebb8fdad4124e02608429d98bf349b) (SheepShaver reports the machine ID as being a Power Mac 9500, as easily seen in Apple System Profiler, so it fits), which seems to work fine, except for the parts that don't work fine no matter what ROM I choose.
+### Network
+If you're on 64-bit Linux there's an issue where slirp basically doesn't work. By doesn't work I mean all web browsers will crash SheepShaver if you try to go anywhere. You'll need sheep_net in that case.
+### JIT
+As I said earlier, JIT is the default and seems to be safe. 68K JIT though... I dunno. Is it still experimental? I leave it off because the worst that can happen is that it might be a bit slower, and SheepShaver is going to be faster than original hardware anyway.
+### Ignore SIGSEGV/illegal instructions
+Hmm... you can either have SheepShaver crash when something goes wrong, or you can have it... not crash and just not run the offending program. 🤔🤔🤔🤔🤔🤔🤔🤔🤔🤔🤔🤔🤔🤔🤔🤔🤔🤔🤔🤔
+
+It'll probably crash anyway, though, but I feel it doesn't hurt to turn these options on. Maybe if you're developing SheepShaver or a Mac application you might turn these off, but then you probably already know what you're doing.
 ## OS installation
 ### Version
 - When MMU is implemented one day, 9.1 and above would be the best option, because it touts stability as one of its new improvements, probably using the MMU. Until then, you want at least 8.6, which is when they added a nanokernel which makes things more stable (IIRC they added protected memory). You'll need 8.6 or higher anyway for Classilla.
