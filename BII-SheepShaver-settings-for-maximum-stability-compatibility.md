@@ -1,0 +1,35 @@
+While I appreciate that there's an emulator that's as unstable as I am, it does get in the way of me trying to enjoy some nostalgic games and whatnot. I want to optimize these two for stability and compatibility. My goal here is to never have the emulator crash or hang. 
+
+A lot of guides out there, for what guides there are with these two emulators, seem to just tell you to go with options that would have been better off with older versions or with older computers, or just easy enough to explain, or they don't explain them at all and they turn out to be wrong. They don't focus on getting the optimal Mac emulation experience.
+
+This page, then, is a project if you will of sorts to figure out which settings are the best to achieve this goal. It makes sense to me that people would want all this by default, and if and only if it's too slow for them do they start tweaking options to make it faster at the expense of other things.
+
+# BasiliskII
+
+## Compilation settings
+
+## Preferences
+
+## OS installation
+
+# SheepShaver
+
+## Compilation settings
+- If you're on modern Linux you really want to use --enable-sdl-audio. Do you really want to have to use padsp to execute SheepShaver every time? No need for that legacy stuff. I mean, SDL1.2 is kinda legacy too, but that's another story.
+- The word on the streets is that SDL is more stable for windowed mode and X (not SDL) is more stable in fullscreen mode. Is that even true at all? Seems weird. It might even be the other way around. I want to find out more about this. If it is true I want to know why, at the very least.
+- JIT seems to be safe, so you might as well leave that on since it's the default.
+- Still unsure if VOSF should be enabled or disabled, and I want to know.
+- --enable-
+
+## Preferences
+### ROM
+QuickTime doesn't like New World ROMs. Or maybe I'm just unlucky. It's still an emulation bug because QuickTime can run on a G3 or whatever just fine in real life and would never break horribly for everyone, it's QuickTime after all.
+
+Anyway, I'm just personally having better success with old world ROMs. I went with Power Mac 7200/7500/8500/9500 (SheepShaver reports the machine ID as being a Power Mac 9500, as easily seen in Apple System Profiler, so it fits)
+## OS installation
+### Version
+- When MMU is implemented one day, 9.1 and above would be the best option, because it touts stability as one of its new improvements, probably using the MMU. Until then, you want at least 8.6, which is when they added a nanokernel which makes things more stable (IIRC they added protected memory). You'll need 8.6 or higher anyway for Classilla.
+- Mac OS 9 adds support for Carbon apps. I thought 8.6 could do Carbon, maybe I'm misremembering.
+### QuickTime
+- The last version of QuickTime you can get for Mac OS 9 is 6.0.3.
+- I seem to recall QuickTime 5 didn't work well for me though, so I ended up using QuickTime 4.1.2 instead. I need to go back and re-test all the versions though since there's probably a thing that requires QT5.
