@@ -4,6 +4,8 @@ A lot of guides out there, for what guides there are with these two emulators, s
 
 This page, then, is a project if you will of sorts to figure out which settings are the best to achieve this goal. It makes sense to me that people would want all this by default, and if and only if it's too slow for them do they start tweaking options to make it faster at the expense of other things.
 
+At the moment these are just based off my experiences, not digging into the actual code. So it might be entirely wrong. I'm sorry if I'm wrong.
+
 # BasiliskII
 
 ## Compilation settings
