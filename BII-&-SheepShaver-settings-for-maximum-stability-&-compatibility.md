@@ -9,7 +9,9 @@ At the moment these are just based off my experiences, not digging into the actu
 # BasiliskII
 
 ## Compilation settings
-
+- If you're on modern Linux you really want to use --enable-sdl-audio. Do you really want to have to use padsp to execute SheepShaver every time? No need for that legacy stuff. I mean, SDL1.2 is kinda legacy too, but that's another story.
+- Use --enable-addressing=banks to ensure BasiliskII uses virtual memory only, and doesn't do any crap which forces you to mess with mmap settings or run as root to expose a security risk. Though if you leave it as default it should choose that anyway.
+- It won't compile with --with-libvhd. You can try it, and if it works for you, lucky you. But it probably won't.
 ## Preferences
 
 ## OS installation
