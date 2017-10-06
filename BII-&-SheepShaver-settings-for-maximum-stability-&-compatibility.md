@@ -13,6 +13,7 @@ At the moment these are just based off my experiences, not digging into the actu
 ## Preferences
 
 ## OS installation
+- Do NOT install the A/ROSE extension, if it is there you'll get a 10 error and be forced to restart on startup. And it doesn't seem to care if you hold Shift or Space or whatever else, so you'll need to boot into another installation of Mac OS to fix it.
 
 # SheepShaver
 
