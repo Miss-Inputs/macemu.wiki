@@ -1,0 +1,7 @@
+- [MacPaint and QuickDraw](https://web.archive.org/web/20120113031122/http://www.computerhistory.org/highlights/macpaint/) (not free license)
+- [Glider PRO](https://github.com/softdorothy/glider_pro) C, GPL2
+- [Glider 4](https://github.com/softdorothy/glider_4) Pascal, MIT
+- [Pararena 2](https://github.com/softdorothy/pararena_2) C, MIT
+- [Glypha 3](https://github.com/softdorothy/glypha_III) C, MIT
+- [Candy Crisis](http://candycrisis.sourceforge.net/) C, GPL2
+- [PlayerPRO](http://playerpro.sourceforge.net/) C/C++/Obj-C, Public domain
