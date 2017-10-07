@@ -14,7 +14,7 @@ System76 Gazelle Professional (gazp7)
 CPU: Intel i7-3720QM @ 2.6GHz  
 RAM: 16GB  
 GPU: Intel HD Graphics 4000  
-OS: Xubuntu 17.04  
+OS: Xubuntu 17.04 (64-bit)
 DE: Xfce 4.12  
 Kernel: 4.10.0-33  
 
