@@ -1,3 +1,9 @@
+TODO:
+- Include MAME tests with Mac IIcx driver for comparison (I can get it running but it's a pain in the arse to make floppy images for every single thing so the emulated system can access them)
+- Include other Mac emulators I can get my hands on (need to get QEMU working)
+- Figure out why every second thing in BasiliskII gives a type 3 error with a random illegal instruction if I launch things more than once, or one thing after launching another thing (I swear BasiliskII worked better than that)
+- Test SheepShaver (and also BII once I get it working better) with different configurations: JIT on/off, Old World/New World ROM, maybe different OSes, different screen resolutions, different QuickTime versions, turn gfxaccel on and off to see if it ever makes a difference
+
 There is also one available [here](http://emaculation.com/doku.php/compatibility_sheet). Everyone's results may vary, of course, as may my own to that article. Basically because I have shitty luck with everything in life, I will always get the worst results from emulation possible. Therefore if I get anything working, it should be near-guaranteed to work for anyone else.
 
 Speaking of shitty luck, **do not trust the Basilisk II tests at the moment**. I fucked up something bigtime.
