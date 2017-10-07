@@ -5,3 +5,4 @@
 - [Glypha 3](https://github.com/softdorothy/glypha_III) C, MIT
 - [Candy Crisis](http://candycrisis.sourceforge.net/) C, GPL2
 - [PlayerPRO](http://playerpro.sourceforge.net/) C/C++/Obj-C, Public domain
+- [Strange Adventures in Infinite Space](http://www.digital-eel.com/sais/source.htm)
