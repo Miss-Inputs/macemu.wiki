@@ -67,4 +67,4 @@ You might be able to get away with 16MB for 7.5.5 I guess.
 ### Essentials
 - You'll want StuffIt Expander to open anything, in case you forgot. Version 5.5 works just fine.
 - You probably want Acrobat Reader (for some documentation) and QuickTime Player, but any game/app that uses those tends to include them, particularly if they come on a CD.
-- I can't seem to get MacsBug to do anything. It'll save you from hard crashes though, in theory, if it does something.
+- I can't seem to get MacsBug to do anything. It'll save you from hard crashes though, in theory, if it does something. If you do and it gets invoked (you'll know it when it does), you can type ES to exit to Finder (force quitting an application if it crashed), or RB to reboot. Or G to exit MacsBug, but that won't do much unless you invoked it manually, and SheepShaver doesn't emulate the Power key or the interrupt switch to my knowledge so I'm not sure how you would. Also, you can type "error #_n_" to look up error number _n_, which is neat I guess. I guess I should link to this: https://tidbits.com/article/5118
