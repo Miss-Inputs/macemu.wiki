@@ -64,3 +64,7 @@ You might be able to get away with 16MB for 7.5.5 I guess.
 ### QuickTime
 - The last version of QuickTime you can get for Mac OS 9 is 6.0.3, 5.0.5 being the lastest version if you're still on 8.5.
 - I seem to recall QuickTime 5 didn't work well for me though, so I ended up using QuickTime 4.1.2 instead. I need to go back and re-test all the versions though since there's probably a thing that requires QT5.
+### Essentials
+- You'll want StuffIt Expander to open anything, in case you forgot. Version 5.5 works just fine.
+- You probably want Acrobat Reader (for some documentation) and QuickTime Player, but any game/app that uses those tends to include them, particularly if they come on a CD.
+- I can't seem to get MacsBug to do anything. It'll save you from hard crashes though, in theory, if it does something.
