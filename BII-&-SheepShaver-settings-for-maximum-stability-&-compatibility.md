@@ -27,9 +27,16 @@ At the moment these are just based off my experiences, not digging into the actu
 
 ## Preferences
 ### ROM
-QuickTime doesn't like New World ROMs. Or maybe I'm just unlucky. It's still an emulation bug because QuickTime can run on a G3 or whatever just fine in real life and would never break horribly for everyone, it's QuickTime after all.
+QuickTime doesn't like New World ROMs, and when running under one, says it can't decode anything. Or maybe I'm just unlucky. It's still an emulation bug because QuickTime can run on a G3 or whatever just fine in real life and would never break horribly for everyone, it's QuickTime after all.
 
-Anyway, I'm just personally having better success with old world ROMs. I find that a lot of them have issues with restarting from inside the emulated system, they'll just hang to a gray screen after the shutdown part. Power Mac G3 (Desktop) seems to work, and the Happy Mac is in colour too so that's nice. I like the Happy Mac. I wish other computers had stuff like that.
+Anyway, I'm just personally having better success with old world ROMs. I find that a lot of them have issues with restarting from inside the emulated system, they'll just hang to a gray screen after the shutdown part. 
+
+Power Mac 6500 seems to work the most so far, and the Happy Mac is in colour too so that's nice. I like the Happy Mac. I wish other computers had stuff like that. Though, it seems to be having an issue with restarting from inside the emulated system, not with a gray screen, but it fails to load all the extensions.
+
+PowerBook G3 doesn't work at all.
+
+TODO Make a compatibility list for all known ROMs, check for QuickTime compatibility and restart compatibility
+
 ### Network
 If you're on 64-bit Linux there's an issue where slirp basically doesn't work. By doesn't work I mean all web browsers will crash SheepShaver if you try to go anywhere. You'll need sheep_net in that case.
 ### JIT
