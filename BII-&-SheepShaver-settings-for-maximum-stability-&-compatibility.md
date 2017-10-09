@@ -31,9 +31,11 @@ QuickTime doesn't like New World ROMs, and when running under one, says it can't
 
 Anyway, I'm just personally having better success with old world ROMs. I find that a lot of them have issues with restarting from inside the emulated system, they'll just hang to a gray screen after the shutdown part. 
 
-Power Mac 6500 seems to work the most so far, and the Happy Mac is in colour too so that's nice. I like the Happy Mac. I wish other computers had stuff like that. Though, it seems to be having an issue with restarting from inside the emulated system, not with a gray screen, but it fails to load all the extensions.
+Power Mac 6500 seems to work the most so far, and the Happy Mac is in colour too so that's nice. I like the Happy Mac. I wish other computers had stuff like that. 
 
-PowerBook G3 doesn't work at all.
+Power Mac 8600/9600 v2 ROM don't like being rebooted, and outright segfaults SheepShaver after spewing a lot of illegal instructions after rebooting.
+
+PowerBook G3 and the newer revision of Power Mac 7100 ROMs don't seem to work at all.
 
 TODO Make a compatibility list for all known ROMs, check for QuickTime compatibility and restart compatibility
 
