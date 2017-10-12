@@ -1,6 +1,6 @@
 TODO:
-- Include MAME tests with Mac IIcx driver for comparison (I can get it running but it's a pain in the arse to make floppy images for every single thing so the emulated system can access them)
-- Include other Mac emulators I can get my hands on (need to get QEMU working)
+- Include MAME tests with Mac IIx driver for comparison (I can get it running but it's a pain in the arse to make floppy images for every single thing so the emulated system can access them)
+- Include other Mac emulators I can get my hands on (need to get QEMU working, PC Emulator, SoftMac, Executor, Fusion)
 - Figure out why every second thing in BasiliskII gives a type 3 error with a random illegal instruction if I launch things more than once, or one thing after launching another thing (I swear BasiliskII worked better than that)
 - Test SheepShaver (and also BII once I get it working better) with different configurations: JIT on/off, Old World/New World ROM, maybe different OSes, different screen resolutions, different QuickTime versions, turn gfxaccel on and off to see if it ever makes a difference
 - Make sure the games I'm testing aren't corrupted, many of them I took from backup CDs I found lying in my shelf dating back to like 2002 when I was a youngin with a real Mac
