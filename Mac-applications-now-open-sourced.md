@@ -6,3 +6,5 @@
 - [Candy Crisis](http://candycrisis.sourceforge.net/) C, GPL2
 - [PlayerPRO](http://playerpro.sourceforge.net/) C/C++/Obj-C, Public domain
 - [Strange Adventures in Infinite Space](http://www.digital-eel.com/sais/source.htm)
+- [Avara](https://github.com/jmunkki/Avara) C++, MIT
+- [Ares](https://arescentral.org/about/) MIT, assets CC BY-NC-SA, movies CC BY-NC-ND
