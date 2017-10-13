@@ -8,3 +8,4 @@
 - [Strange Adventures in Infinite Space](http://www.digital-eel.com/sais/source.htm)
 - [Avara](https://github.com/jmunkki/Avara) C++, MIT
 - [Ares](https://arescentral.org/about/) MIT, assets CC BY-NC-SA, movies CC BY-NC-ND
+- [JPEGView](http://aarongiles.com/macsoft/index.html) Restrictive license
