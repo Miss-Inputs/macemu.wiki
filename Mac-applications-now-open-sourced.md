@@ -9,3 +9,4 @@
 - [Avara](https://github.com/jmunkki/Avara) C++, MIT
 - [Ares](https://arescentral.org/about/) MIT, assets CC BY-NC-SA, movies CC BY-NC-ND
 - [JPEGView](http://aarongiles.com/macsoft/index.html) Restrictive license
+- [Nanosaur](http://www.pangeasoft.net/nano/nanosource.html) SUPER restrictive license, not allowed to port or modify it
