@@ -16,8 +16,7 @@ At the moment these are just based off my experiences, not digging into the actu
 
 ## OS installation
 - Do NOT install the A/ROSE extension, if it is there you'll get a 10 error and be forced to restart on startup. And it doesn't seem to care if you hold Shift or Space or whatever else, so you'll need to boot into another installation of Mac OS to fix it.
-- If you leave the SystemAV extension enabled, there seems to be an issue with launching games more than once, where you get type 3 errors everywhere, and sometimes you just get type 3 errors, and it's basically nasty and leaves a lot of things unplayable. Unfortunately the Monitors & Sound control panel needs it, and the Screen control panel won't work, so you'll have to use the Control Strip to switch colour depths.
-EDIT: Disregard that, it was something else. But I'm on to something here. I swear.
+- If you leave the OpenTransportLib.68K extension enabled, there seems to be an issue with launching games more than once, where you get type 3 errors everywhere, and sometimes you just get type 3 errors, and it's basically nasty and leaves a lot of things unplayable. That extension probably has something to do with internet access though, so that might break networking stuff (not that you can get to any website which forces HTTPS on you which is most of them these days, but still). Bugger.
 - If you're using sheep_net.ko it doesn't seem to like DHCP, and attempting to view a website will probably just hang Basilisk.
 
 # SheepShaver
