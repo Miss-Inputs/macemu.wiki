@@ -16,13 +16,15 @@ At the moment these are just based off my experiences, not digging into the actu
 
 ## OS installation
 - Do NOT install the A/ROSE extension, if it is there you'll get a 10 error and be forced to restart on startup. And it doesn't seem to care if you hold Shift or Space or whatever else, so you'll need to boot into another installation of Mac OS to fix it.
+- If you leave the SystemAV extension enabled, there seems to be an issue with launching games more than once, where you get type 3 errors everywhere, and sometimes you just get type 3 errors, and it's basically nasty and leaves a lot of things unplayable. Unfortunately the Monitors & Sound control panel needs it, and the Screen control panel won't work, so you'll have to use the Control Strip to switch colour depths.
+- If you're using sheep_net.ko it doesn't seem to like DHCP, and attempting to view a website will probably just hang Basilisk.
 
 # SheepShaver
 
 ## Compilation settings
 - If you're on modern Linux you really want to use --enable-sdl-audio. Do you really want to have to use padsp to execute SheepShaver every time? No need for that legacy stuff. I mean, SDL1.2 is kinda legacy too, but that's another story.
 - The word on the streets is that SDL is more stable for fullscreen mode and X (not SDL) is more stable in windowed mode. Is that even true at all? Seems weird. I want to find out more about this. If it is true I want to know why, at the very least.
-- JIT seems to be safe, so you might as well leave that on since it's the default.
+- JIT seems to be safe, so you might as well leave that on since it's the default. Actually, I couldn't get it to compile with --disable-jit.
 - Looks like if you enable VOSF, the emulator sometimes hangs randomly if you leave it alone just sitting there doing nothing. Better disable VOSF. Edit: Actually, that happens without VOSF, too. I wish I knew what caused that...
 
 ## Preferences
