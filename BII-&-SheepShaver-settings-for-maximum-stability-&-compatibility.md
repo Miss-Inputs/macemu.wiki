@@ -25,7 +25,7 @@ At the moment these are just based off my experiences, not digging into the actu
 - If you're on modern Linux you really want to use --enable-sdl-audio. Do you really want to have to use padsp to execute SheepShaver every time? No need for that legacy stuff. I mean, SDL1.2 is kinda legacy too, but that's another story.
 - The word on the streets is that SDL is more stable for fullscreen mode and X (not SDL) is more stable in windowed mode. Is that even true at all? Seems weird. I want to find out more about this. If it is true I want to know why, at the very least.
 - JIT seems to be safe, so you might as well leave that on since it's the default. Actually, I couldn't get it to compile with --disable-jit.
-- Looks like if you enable VOSF, the emulator sometimes hangs randomly if you leave it alone just sitting there doing nothing. Better disable VOSF. Edit: Actually, that happens without VOSF, too. I wish I knew what caused that...
+- ~~Looks like if you enable VOSF, the emulator sometimes hangs randomly if you leave it alone just sitting there doing nothing. Better disable VOSF. Edit: Actually, that happens without VOSF, too. I wish I knew what caused that...~~
 
 ## Preferences
 ### ROM
